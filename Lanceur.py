@@ -60,7 +60,7 @@ from TraqSaisieEntite import Application as TraqSaisieEntite
 
 # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
 # journalisation
-TraqLogW.param_log_function("user","INFO","Dépendances chargées")
+TraqLogW.param_log_function("user","INFO","Trq_Dépendances chargées")
 # 
 # ----------------------------------------------------------------
 # Subclass QColor to customize your QColor
@@ -238,7 +238,7 @@ class MainWindow(QMainWindow):
         self.createStatusBar()
         # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
         # journalisation
-        TraqLogW.param_log_function("user","INFO","Eléments fonctionnels du programme créés")
+        TraqLogW.param_log_function("user","INFO","Trq_Eléments fonctionnels du programme créés")
         #         
     # ----------------------------------------------------------------
     # Les widgets de l'appli          
@@ -266,7 +266,7 @@ class MainWindow(QMainWindow):
             root.addChild(node)
         # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
         # journalisation
-        TraqLogW.param_log_function("user","INFO","Arborescence DATA créée")
+        TraqLogW.param_log_function("user","INFO","Trq_Arborescence DATA créée")
         
         # ----------------------------------------------------------------
         # Utilisation du widget QTreeView pour dir 
@@ -277,7 +277,7 @@ class MainWindow(QMainWindow):
         treeView2.expandToDepth(0)    
         # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
         # journalisation
-        TraqLogW.param_log_function("user","INFO","Arborescence DIR créée")
+        TraqLogW.param_log_function("user","INFO","Trq_Arborescence DIR créée")
         
         # ----------------------------------------------------------------
         # QSplitter permet de diviser l'espace en sous-zones.                
@@ -320,7 +320,7 @@ class MainWindow(QMainWindow):
         self.setCentralWidget(splitterHorizMid) 
         # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
         # journalisation
-        TraqLogW.param_log_function("user","INFO","Widgets organisés")
+        TraqLogW.param_log_function("user","INFO","Trq_Widgets organisés")
         #  
     def fillEditor(self, editor):
         # On charge le contenu du fichier dans l'éditeur
@@ -401,7 +401,7 @@ class MainWindow(QMainWindow):
         
         # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
         # journalisation
-        TraqLogW.param_log_function("user","INFO","Boites à outils créée")
+        TraqLogW.param_log_function("user","INFO","Trq_Boites à outils créée")
         # 
     # ----------------------------------------------------------------
     # Menu 
@@ -428,7 +428,7 @@ class MainWindow(QMainWindow):
         file_menu.addAction(self.actAbout)
         # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
         # journalisation
-        TraqLogW.param_log_function("user","INFO","Menu créé")
+        TraqLogW.param_log_function("user","INFO","Trq_Menu créé")
         # 
     # ----------------------------------------------------------------
     # barre de status
@@ -453,7 +453,7 @@ class MainWindow(QMainWindow):
         barrestatus.addPermanentWidget(label4_barrestatus)
         # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
         # journalisation
-        TraqLogW.param_log_function("user","INFO","Barre de status créée")
+        TraqLogW.param_log_function("user","INFO","Trq_Barre de status créée")
         # 
     # ----------------------------------------------------------------
     # Gestion des évènements   
@@ -461,7 +461,7 @@ class MainWindow(QMainWindow):
         print("click", s)
         # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
         # journalisation
-        TraqLogW.param_log_function("user","INFO","Click sur le bouton xxx")
+        TraqLogW.param_log_function("user","INFO","Trq_Click sur le bouton xxx")
         # 
     def createActions(self):
         icoParser = TraqParserconfig.param_cible_function("Config.conf","Chemins_rel","Chemin_Icones_svg")
@@ -534,36 +534,36 @@ class MainWindow(QMainWindow):
         if dlg_entite.exec():
             # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
             # journalisation
-            TraqLogW.param_log_function("user","INFO","Création d'une entité")
+            TraqLogW.param_log_function("user","INFO","Trq_Création d'une entité")
             #
         else:
             # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
             # journalisation
-            TraqLogW.param_log_function("user","INFO","Annulation création d'une entité")
+            TraqLogW.param_log_function("user","INFO","Trq_Annulation création d'une entité")
             #
     def fct_newCible(self,Dialog):
         dlg_cible = CustomDialog_Cible(self)
         if dlg_cible.exec():
             # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
             # journalisation
-            TraqLogW.param_log_function("user","INFO","Création d'une nouvelle cible")
+            TraqLogW.param_log_function("user","INFO","Trq_Création d'une nouvelle cible")
             #
         else:
             # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
             # journalisation
-            TraqLogW.param_log_function("user","INFO","Annulation création d'une nouvelle cible")
+            TraqLogW.param_log_function("user","INFO","Trq_Annulation création d'une nouvelle cible")
             #
     def fct_About(self, Dialog):
         dlg_about = CustomDialog_About(self)
         if dlg_about.exec():
             # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
             # journalisation
-            TraqLogW.param_log_function("user","INFO","Affichage A propos")
+            TraqLogW.param_log_function("user","INFO","Trq_Affichage A propos")
             #
         else:
             # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
             # journalisation
-            TraqLogW.param_log_function("user","INFO","Non affichage A propos")
+            TraqLogW.param_log_function("user","INFO","Trq_Non affichage A propos")
             #
     # ----------------------------------------------------------------
     # Gestion de la fermeture
@@ -574,7 +574,7 @@ class MainWindow(QMainWindow):
         if reply == QMessageBox.Yes:
             # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
             # journalisation
-            TraqLogW.param_log_function("user","INFO","Fermeture de Traqueur_fdr")
+            TraqLogW.param_log_function("user","INFO","Trq_Fermeture de Traqueur_fdr")
             event.accept()
         else:
             event.ignore()
@@ -586,7 +586,7 @@ class MainWindow(QMainWindow):
 app = QApplication(sys.argv)
 # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
 # journalisation
-TraqLogW.param_log_function("user","INFO","Démarrage Traqueur-fdr")
+TraqLogW.param_log_function("user","INFO","Trq_Démarrage Traqueur-fdr")
 # 
 window = MainWindow()
 # 
@@ -597,7 +597,7 @@ with open("Style/"+styleQss,"r") as file:
 # 
 # >>>''''''''''''''''''''''''''''''''''''''''''''''''''''''''''<<<
 # journalisation
-TraqLogW.param_log_function("user","INFO","Style appliqué")
+TraqLogW.param_log_function("user","INFO","Trq_Style appliqué")
 # 
 # affichage
 window.show()

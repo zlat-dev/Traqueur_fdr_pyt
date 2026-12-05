@@ -1,2 +1,5 @@
-/__pycache__
-/z_UI-designer-qt6
+__pycache__/
+z_UI-designer-qt6/
+Log/
+Icon_set_png/
+Icon_set_svg/
